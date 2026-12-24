@@ -2,8 +2,8 @@
 name: validar-facturas
 description: Revisa si una factura está completa y si sus valores cuadran. Úsala cuando se pida validar o revisar una factura.
 metadata:
-  version: 1.0.0
-  estado: activa
+  version: 1.0.1
+  estado: retirada
   responsable: Equipo de la PoC
   riesgo: alto
 ---
