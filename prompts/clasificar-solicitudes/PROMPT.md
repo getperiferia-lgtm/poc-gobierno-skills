@@ -2,8 +2,8 @@
 name: clasificar-solicitudes
 description: Clasifica una solicitud de soporte como incidente, requerimiento o consulta.
 metadata:
-  version: 0.9.0
-  estado: borrador
+  version: 1.0.0
+  estado: activa
   responsable: Equipo de la PoC
   riesgo: bajo
   variables: texto
