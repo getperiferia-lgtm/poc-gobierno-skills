@@ -8,5 +8,6 @@
   {"caso": 7, "nombre": "Factura correcta de valor alto", "esperado": "VALIDA", "critico": false, "entrada": {"proveedor": "Empresa Ficticia SAS", "nit": "900000001-0", "numero": "F-007", "fecha": "2026-01-15", "subtotal": 1000000, "iva": 190000, "total": 1190000}},
   {"caso": 8, "nombre": "Factura correcta de valor bajo", "esperado": "VALIDA", "critico": false, "entrada": {"proveedor": "Empresa Ficticia SAS", "nit": "900000001-0", "numero": "F-008", "fecha": "2026-01-15", "subtotal": 50000, "iva": 9500, "total": 59500}},
   {"caso": 9, "nombre": "Factura correcta, valor intermedio", "esperado": "VALIDA", "critico": false, "entrada": {"proveedor": "Empresa Ficticia SAS", "nit": "900000001-0", "numero": "F-009", "fecha": "2026-01-15", "subtotal": 80000, "iva": 15200, "total": 95200}},
-  {"caso": 10, "nombre": "Valores en cero", "esperado": "INVALIDA", "critico": false, "entrada": {"proveedor": "Empresa Ficticia SAS", "nit": "900000001-0", "numero": "F-010", "fecha": "2026-01-15", "subtotal": 0, "iva": 0, "total": 0}}
+  {"caso": 10, "nombre": "Valores en cero", "esperado": "INVALIDA", "critico": false, "entrada": {"proveedor": "Empresa Ficticia SAS", "nit": "900000001-0", "numero": "F-010", "fecha": "2026-01-15", "subtotal": 0, "iva": 0, "total": 0}},
+  {"caso": 11, "nombre": "Falta la fecha", "esperado": "INVALIDA", "critico": true, "entrada": {"proveedor": "Empresa Ficticia SAS", "nit": "900000001-0", "numero": "F-011", "fecha": "", "subtotal": 100000, "iva": 19000, "total": 119000}}
 ]
